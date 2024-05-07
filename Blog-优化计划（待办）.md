@@ -21,3 +21,7 @@
 ## 安全
 - 禁止第三方Cookie
 - 在输入地方可能导致XSS攻击进行防范；
+
+## 加载速度
+- 使用vercel托管应用
+- 使用fastly.jsdelivr.net来加速资源
